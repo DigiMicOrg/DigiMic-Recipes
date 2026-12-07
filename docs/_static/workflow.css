@@ -38,3 +38,34 @@
 #workflow-overview ul > li:hover {
   color: var(--pst-color-primary);
 }
+
+.workflow-toolbar {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+.workflow-toolbar button {
+  padding: 0.25rem 0.7rem;
+  border: 1px solid var(--pst-color-border);
+  border-radius: 0.35rem;
+  color: var(--pst-color-text-base);
+  background: var(--pst-color-surface);
+}
+.workflow-toolbar button:disabled { opacity: 0.5; }
+.workflow-toolbar output { color: var(--pst-color-text-base); }
+#workflow-overview .workflow-viewport {
+  max-height: min(75vh, 900px);
+  overflow: auto;
+  cursor: grab;
+  touch-action: none;
+  user-select: none;
+  border: 1px solid var(--pst-color-border);
+  border-radius: 0.5rem;
+}
+#workflow-overview .workflow-viewport.is-dragging { cursor: grabbing; }
+#workflow-overview .workflow-viewport > svg {
+  min-width: 0;
+  max-width: none;
+  height: auto;
+}
