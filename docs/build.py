@@ -21,7 +21,7 @@ def main():
 
     with tempfile.TemporaryDirectory() as tmp:
         source = Path(tmp)
-        for name in ("_config.yml", "_toc.yml", "intro.md", "soil-coalescence.md", "logo.svg"):
+        for name in ("_config.yml", "_toc.yml", "intro.md", "logo.svg"):
             shutil.copy2(docs / name, source / name)
         for notebook_file in docs.glob("*.ipynb"):
             shutil.copy2(notebook_file, source / notebook_file.name)
