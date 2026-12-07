@@ -26,7 +26,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
   const minus = button("−", "Zoom out", () => resize(zoom / 1.25));
   const plus = button("+", "Zoom in", () => resize(zoom * 1.25));
-  button("Reset", "Reset zoom and position", () => resize(1, false));
+  button("Fit", "Fit the complete workflow in the viewer", () => resize(1, false));
   const level = document.createElement("output");
   level.setAttribute("aria-live", "polite");
   toolbar.append(level);
@@ -37,7 +37,11 @@ document.addEventListener("DOMContentLoaded", () => {
     const x = (viewport.scrollLeft + viewport.clientWidth / 2) / oldWidth;
     const y = (viewport.scrollTop + viewport.clientHeight / 2) / oldHeight;
     zoom = Math.max(0.5, Math.min(4, next));
-    diagram.style.width = `${zoom * 100}%`;
+    const {width, height} = diagram.viewBox.baseVal;
+    const fitHeight = Math.min(window.innerHeight * 0.68, 820);
+    const fitWidth = Math.min(viewport.clientWidth, fitHeight * width / height);
+    diagram.style.width = `${fitWidth * zoom}px`;
+    diagram.style.marginInline = fitWidth * zoom <= viewport.clientWidth ? "auto" : "0";
     const bounds = diagram.getBoundingClientRect();
     viewport.scrollTo(
       center ? x * bounds.width - viewport.clientWidth / 2 : 0,
@@ -64,5 +68,6 @@ document.addEventListener("DOMContentLoaded", () => {
     drag = undefined;
     viewport.classList.remove("is-dragging");
   });
+  window.addEventListener("resize", () => resize(zoom, false));
   resize(1, false);
 });
