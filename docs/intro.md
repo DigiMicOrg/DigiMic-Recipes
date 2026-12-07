@@ -10,5 +10,6 @@ community modeling.
 DigiMic-CRM is the name used in this guide for the package currently distributed
 as [DigiMicPy](https://github.com/DigiMicOrg/DigiMicPy). DigiMic-GEM is the current
 name of the sequencing-data workflow formerly called GEM-CRM.
+- [Analyze soil microbiome coalescence](soil-coalescence) with DigiMic-GEM and DigiMicPy using 16S data from two parents and their day-60 coalescence sample.
 
 {download}`Download the complete Jupyter notebook <abundance_prediction.ipynb>`

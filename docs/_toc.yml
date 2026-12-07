@@ -8,3 +8,4 @@ chapters:
     sections:
       - file: workflow-overview
   - file: community-coalescence
+  - file: soil-coalescence
