@@ -1,0 +1,14 @@
+title: DigiMic Recipes
+logo: logo.svg
+only_build_toc_files: true
+
+execute:
+  execute_notebooks: "off"
+
+repository:
+  url: https://github.com/DigiMicOrg/DigiMic-Recipes
+  branch: main
+  path_to_book: docs
+
+html:
+  use_repository_button: true
