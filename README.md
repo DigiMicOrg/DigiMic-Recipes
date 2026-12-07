@@ -1,7 +1,7 @@
 # DigiMic Recipes
 
 [Predicting microbial community abundance](abundance_prediction.ipynb) demonstrates
-a synthetic DigiMicPy simulation and a genus-level comparison for ENA sample
+a synthetic simulation with DigiMic-CRM and a DigiMic-GEM analysis of ENA sample
 ERR1543746. The notebook includes installation, input, execution, and output
 instructions. The published page renders the saved notebook and its archived
 real-data figure.

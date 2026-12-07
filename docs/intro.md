@@ -1,10 +1,13 @@
 # DigiMic Recipes
 
-Use [DigiMicPy](https://github.com/DigiMicOrg/DigiMicPy) to simulate a microbial
-community and DigiMic-GEM to compare modeled and observed genus-level abundances
-for a real 16S sample.
+These examples show how to use packages from the DigiMic platform for microbial
+community modeling.
 
-- [Simulate a microbial community](simulation) with six consumers and four resources.
-- [Compare a real 16S community](real-data) using ENA sample ERR1543746.
+- [Simulate a microbial community](simulation) with DigiMic-CRM, using six consumers and four resources.
+- [Community dynamic from sequencing data](real-data) uses DigiMic-GEM to analyze ENA sample ERR1543746 and compare modeled and observed genus-level abundances.
+
+DigiMic-CRM is the name used in this guide for the package currently distributed
+as [DigiMicPy](https://github.com/DigiMicOrg/DigiMicPy). DigiMic-GEM is the current
+name of the sequencing-data workflow formerly called GEM-CRM.
 
 {download}`Download the complete Jupyter notebook <abundance_prediction.ipynb>`
