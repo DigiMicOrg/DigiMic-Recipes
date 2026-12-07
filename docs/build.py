@@ -1,4 +1,4 @@
-"""Build the two recipe chapters from the repository notebook."""
+"""Build the recipe book from the repository notebooks."""
 
 import re
 import shutil

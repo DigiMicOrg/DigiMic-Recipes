@@ -7,3 +7,4 @@ chapters:
   - file: real-data
     sections:
       - file: workflow-overview
+  - file: community-coalescence
