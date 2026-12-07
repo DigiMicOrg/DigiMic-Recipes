@@ -17,3 +17,4 @@ sphinx:
   config:
     html_static_path: [_static]
     html_js_files: [figure-zoom.js]
+    html_css_files: [workflow.css]
