@@ -23,6 +23,8 @@ def main():
         source = Path(tmp)
         for name in ("_config.yml", "_toc.yml", "intro.md", "logo.svg"):
             shutil.copy2(docs / name, source / name)
+        for notebook_file in docs.glob("*.ipynb"):
+            shutil.copy2(notebook_file, source / notebook_file.name)
         shutil.copytree(docs / "_static", source / "_static")
         shutil.copytree(repo / "examples", source / "examples")
         shutil.copy2(notebook_path, source / notebook_path.name)
