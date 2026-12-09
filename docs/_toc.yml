@@ -7,5 +7,6 @@ chapters:
   - file: real-data
     sections:
       - file: workflow-overview
+      - file: digimic-gem-methodology
   - file: community-coalescence
   - file: soil-coalescence
